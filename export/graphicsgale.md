@@ -1,1 +1,0 @@
-GraphicsGale export notes

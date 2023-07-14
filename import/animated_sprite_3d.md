@@ -1,1 +1,0 @@
-AnimatedSprite3D import notes
