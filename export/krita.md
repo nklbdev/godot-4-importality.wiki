@@ -1,0 +1,1 @@
+Krita export notes

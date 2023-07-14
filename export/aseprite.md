@@ -1,0 +1,1 @@
+Aseprite export notes
