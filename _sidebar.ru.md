@@ -1,4 +1,6 @@
 # Содержание
+* [[Несколько слов о процессе импорта в Godot|home-(ru)]]
+* [[Про накопители в оперативной памяти (RAM-Drive)|about-ram_drives-(ru)]]
 * [[Экспорт|export-(ru)]]
     * [[Aseprite|export-aseprite-(ru)]]
     * [[GIF|export-gif-(ru)]]

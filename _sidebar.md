@@ -1,4 +1,6 @@
 # Table of Contents
+* [[Home|home]]
+* [[About RAM-Drives|about-ram_drives-(en)]]
 * [[Export|export-(en)]]
     * [[Aseprite|export-aseprite-(en)]]
     * [[GIF|export-gif-(en)]]
