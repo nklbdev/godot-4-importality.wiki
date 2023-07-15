@@ -1,9 +1,11 @@
-Заметки об экспорте из Krita
+# Заметки об экспорте данных из Krita
 
-[![en](https://img.shields.io/badge/lang-en-red.svg)](export-krita-(en))
-[![ru](https://img.shields.io/badge/lang-ru-green.svg)](export-krita-(ru))
+[![en](https://img.shields.io/badge/lang-en-red.svg)](exporting-data-from-krita-(en))
+[![ru](https://img.shields.io/badge/lang-ru-green.svg)](exporting-data-from-krita-(ru))
 
-![image](https://github.com/nklbdev/godot-4-importality/assets/7024016/00c5c63b-0987-4e5a-b1ed-eca5d3d5e9b7)
+<p align="center"><img src="https://github.com/nklbdev/godot-4-importality/assets/7024016/0f90ca61-0b49-4879-a733-e0e1df68c443" /></p>
+
+<p align="center"><img src="https://github.com/nklbdev/godot-4-importality/assets/7024016/00c5c63b-0987-4e5a-b1ed-eca5d3d5e9b7" /></p>
 
 Krita в монопольном режиме использует базу данных для работы со своими ресурсами в своей папке в профиле текущего пользователя. По этому под одним и тем же пользователем не удастся запустить второй экземпляр приложения. Krita позволяет создать несколько окон, но они все управляются одним и тем же экземпляром приложения. По этому консольная команда Krita на экспорт кадров заблокируется в ожидании, пока не будут закрыты все окна Krita.
 

@@ -3,7 +3,7 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](about-ram_drives-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](about-ram_drives-(ru))
 
-![image](https://github.com/nklbdev/godot-4-importality/assets/7024016/85022f4e-7cc1-4c46-b83b-fae75d03378a)
+<p align="center"><img src="https://github.com/nklbdev/godot-4-importality/assets/7024016/85022f4e-7cc1-4c46-b83b-fae75d03378a" /></p>
 
 Для некоторых исходных форматов графики (Aseprite, Krita или Pencil2D) для экспорта их в последовательность изображений требуется запустить приложение, в котором они были сделаны, с помощью консольной команды. Krita и Pencil2D генерируют набор пронумерованных `*.png`-файлов. Aseprite создает уже упакованный атлас (sprite sheet). После этого импортер прочитывает их и удаляет. Место, где они будут создаваться, нужно указать в настройках плагина.
 

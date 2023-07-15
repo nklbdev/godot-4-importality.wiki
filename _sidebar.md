@@ -1,18 +1,19 @@
 # Table of Contents
-* [[Home|home]]
-* [[About RAM-Drives|about-ram_drives-(en)]]
-* [[Export|export-(en)]]
-    * [[Aseprite|export-aseprite-(en)]]
-    * [[GIF|export-gif-(en)]]
-    * [[GraphicsGale|export-graphics_gale-(en)]]
-    * [[Krita|export-krita-(en)]]
-    * [[Pencil2D|export-pencil_2d-(en)]]
-    * [[Piskel|export-piskel-(en)]]
-    * [[Pixelorama|export-pixelorama-(en)]]
-* [[Import|import-(en)]]
-    * [[AnimatedSprite2D|import-animated_sprite_2d-(en)]]
-    * [[AnimatedSprite3D|import-animated_sprite_3d-(en)]]
-    * [[Sprite2D with AnimationPlayer|import-sprite_2d-with-animation_player-(en)]]
-    * [[Sprite3D with AnimationPlayer|import-sprite_3d-with-animation_player-(en)]]
-    * [[SpriteFrames|import-sprite_frames-(en)]]
-    * [[TextureRect with AnimationPlayer|import-texture_rect-with-animation_player-(en)]]
+
+- [Importality](home)
+- [About RAM-Drives](about-ram_drives-(en))
+- [Exporting data from source files](export-(en))
+    - [Aseprite](exporting-data-from-aseprite-(en))
+    - [GIF](exporting-data-from-gif-(en))
+    - [GraphicsGale](exporting-data-from-graphics_gale-(en))
+    - [Krita](exporting-data-from-krita-(en))
+    - [Pencil2D](exporting-data-from-pencil_2d-(en))
+    - [Piskel](exporting-data-from-piskel-(en))
+    - [Pixelorama](exporting-data-from-pixelorama-(en))
+- [Importing data into Godot resources](import-(en))
+    - [AnimatedSprite2D](importing-data-into-animated_sprite_2d-(en))
+    - [AnimatedSprite3D](importing-data-into-animated_sprite_3d-(en))
+    - [Sprite2D with AnimationPlayer](importing-data-into-sprite_2d-with-animation_player-(en))
+    - [Sprite3D with AnimationPlayer](importing-data-into-sprite_3d-with-animation_player-(en))
+    - [SpriteFrames](importing-data-into-sprite_frames-(en))
+    - [TextureRect with AnimationPlayer](importing-data-into-texture_rect-with-animation_player-(en))

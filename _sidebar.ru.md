@@ -1,18 +1,19 @@
 # Содержание
-* [[Несколько слов о процессе импорта в Godot|home-(ru)]]
-* [[Про накопители в оперативной памяти (RAM-Drive)|about-ram_drives-(ru)]]
-* [[Экспорт|export-(ru)]]
-    * [[Aseprite|export-aseprite-(ru)]]
-    * [[GIF|export-gif-(ru)]]
-    * [[GraphicsGale|export-graphics_gale-(ru)]]
-    * [[Krita|export-krita-(ru)]]
-    * [[Pencil2D|export-pencil_2d-(ru)]]
-    * [[Piskel|export-piskel-(ru)]]
-    * [[Pixelorama|export-pixelorama-(ru)]]
-* [[Импорт|import-(ru)]]
-    * [[AnimatedSprite2D|import-animated_sprite_2d-(ru)]]
-    * [[AnimatedSprite3D|import-animated_sprite_3d-(ru)]]
-    * [[Sprite2D с AnimationPlayer|import-sprite_2d-with-animation_player-(ru)]]
-    * [[Sprite3D с AnimationPlayer|import-sprite_3d-with-animation_player-(ru)]]
-    * [[SpriteFrames|import-sprite_frames-(ru)]]
-    * [[TextureRect с AnimationPlayer|import-texture_rect-with-animation_player-(ru)]]
+
+- [Importality](home-(ru))
+- [Про накопители в оперативной памяти (RAM-Drive)](about-ram_drives-(ru))
+- [Экспорт данных из исходных файлов](exporting-data-(ru))
+    - [Aseprite](exporting-data-from-aseprite-(ru))
+    - [GIF](exporting-data-from-gif-(ru))
+    - [GraphicsGale](exporting-data-from-graphics_gale-(ru))
+    - [Krita](exporting-data-from-krita-(ru))
+    - [Pencil2D](exporting-data-from-pencil_2d-(ru))
+    - [Piskel](exporting-data-from-piskel-(ru))
+    - [Pixelorama](exporting-data-from-pixelorama-(ru))
+- [Импорт данных в ресурсы Godot](importing-data-(ru))
+    - [AnimatedSprite2D](importing-data-into-animated_sprite_2d-(ru))
+    - [AnimatedSprite3D](importing-data-into-animated_sprite_3d-(ru))
+    - [Sprite2D с AnimationPlayer](importing-data-into-sprite_2d-with-animation_player-(ru))
+    - [Sprite3D с AnimationPlayer](importing-data-into-sprite_3d-with-animation_player-(ru))
+    - [SpriteFrames](importing-data-into-sprite_frames-(ru))
+    - [TextureRect с AnimationPlayer](importing-data-into-texture_rect-with-animation_player-(ru))
