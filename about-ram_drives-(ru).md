@@ -1,4 +1,4 @@
-# Про накопители в оперативной памяти (RAM-Drive)
+# Про временные файлы и накопители в оперативной памяти (RAM-Drive)
 
 [![en](https://img.shields.io/badge/lang-en-red.svg)](about-ram_drives-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](about-ram_drives-(ru))
