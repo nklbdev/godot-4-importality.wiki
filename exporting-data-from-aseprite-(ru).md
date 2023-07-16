@@ -10,7 +10,7 @@
 Text
 
 <p align="center">
-<img src="https://img.itch.zone/aW1hZ2UvMTg2MjY2MS8xMDk1MTY5OS5naWY=/original/n9szDc.gif" />
+<img src="https://github.com/nklbdev/godot-4-importality/assets/7024016/cfc50083-c877-4b39-9957-e563a85a64df" />
 </p>
 
 <p align="center">
