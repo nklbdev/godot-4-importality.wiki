@@ -28,6 +28,7 @@ Krita в монопольном режиме использует базу да�
 Windows:
 
 - [runas](https://en.wikipedia.org/wiki/Runas) от [Microsoft](https://www.microsoft.com)
+- [Start-Process](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/start-process) от [Microsoft](https://www.microsoft.com) - командлет среды [PowerShell](https://learn.microsoft.com/en-us/powershell)
 - [PsExec](https://learn.microsoft.com/ru-ru/sysinternals/downloads/psexec) от [Mark Russinovich](https://en.wikipedia.org/wiki/Mark_Russinovich)
 - [gsudo](https://github.com/gerardog/gsudo) от [Gerardo Grignoli](https://github.com/gerardog)
 - [MiniRunAs](https://www.source-code.biz/snippets/c/1.htm) от [Christian d'Heureuse](https://www.inventec.ch/chdh)
@@ -50,5 +51,8 @@ Mac OS:
 
 - Запускать Krita для рисования от имени дополнительного пользователя, а в Godot работать от имени основного. Тогда для экспорта плагин будет запускать команду Krita от имени основного пользователя (наиболее простой вариант, но Krita будет сохранять данные своих сессий в профиле дополнительного пользователя).
 - Запускать Krita и Godot из-под основного пользователя, но создать специальную команду или сценарий оболочки командной строки, который будет запускать Krita для экспорта из-под дополнительного пользователя (более сложный и более опасный вариант, потому что возможно вам придется в файле сценария указать пароль для дополнительного пользователя).
+
+[Скрипт PowerShell для запуска команды от имени другого пользователя с сохранёнными учётными данными](https://gist.github.com/nklbdev/96ba2b7217c7665d7eb2fa99cca8f480)
+
 
 <p align="center"><img src="https://github.com/nklbdev/godot-4-importality/assets/7024016/00c5c63b-0987-4e5a-b1ed-eca5d3d5e9b7" /></p>
