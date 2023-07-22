@@ -17,3 +17,4 @@
     - [Sprite3D с AnimationPlayer](importing-data-into-sprite_3d-with-animation_player-(ru))
     - [SpriteFrames](importing-data-into-sprite_frames-(ru))
     - [TextureRect с AnimationPlayer](importing-data-into-texture_rect-with-animation_player-(ru))
+    - [Sprite Sheet](importing-data-into-sprite_sheet-(ru))
