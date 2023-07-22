@@ -3,9 +3,15 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](exporting-data-from-pencil_2d-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](exporting-data-from-pencil_2d-(ru))
 
-<p align="center"><img src="https://github.com/nklbdev/godot-4-importality/assets/7024016/635e04ff-a1dd-489e-813d-e99262ffb413" /></p>
+<p align="center">
+<img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/635e04ff-a1dd-489e-813d-e99262ffb413" />
+</p>
 
 Pencil2D - это простой и очень отзывчивый редактор анимаций. В нём легче всего начать создавать свои первые мультфильмы или даже игровые ассеты.
+
+<p align="center">
+<img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/27b2802c-408f-4cf6-a6c1-a0a99dd070ad" />
+</p>
 
 ## Проблемы Pencil2D
 
