@@ -3,9 +3,9 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](exporting-data-from-aseprite-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](exporting-data-from-aseprite-(ru))
 
-<a href="https://www.aseprite.org" /><p align="center">
+<p align="center">
 <img src="https://github.com/nklbdev/godot-4-importality/assets/7024016/e462aa03-3895-4c32-8b4a-294099b9c5e9" />
-</p></a>
+</p>
 
 [Aseprite](https://www.aseprite.org) - замечательное приложение для работы с pixel-art графикой и анимацией. У него много удобных инструментов для рисования, возможность изменения палитр и таблица слоев и кадров. На линии кадров можно выделять диапазоны с помощью тегов, в которых можно указать направление и количество повторений анимации. Для каждого кадра можно индивидуально задать длительность. Слои могут быть 4 типов: обычный растровый слой, референсный слой, слой тайловой карты и группа слоёв.
 
