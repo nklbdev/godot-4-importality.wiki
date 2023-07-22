@@ -4,9 +4,7 @@
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](exporting-data-from-krita-(ru))
 
 <p align="center">
-<a href="https://krita.org">
 <img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/0f90ca61-0b49-4879-a733-e0e1df68c443" />
-</a>
 </p>
 
 [Krita](https://krita.org) - это мощное приложение для рисования растровой графики и анимации, ретуши и различных преобразований изображений. Так же у него есть некоторые функции векторной графики. Оно построено на базе [фреймворка Qt](https://www.qt.io/) и является частью [KDE](https://kde.org/). Оно поддерживает установку различных плагинов и ресурсов, таких как кисти и эффекты. У него есть [API](https://api.kde.org/krita/html) для сценариев на [Python](https://www.python.org/) и небольшой [CLI](https://docs.krita.org/en/reference_manual/linux_command_line.html) (интерфейс командной строки) для экспорта или преобразования файлов.
