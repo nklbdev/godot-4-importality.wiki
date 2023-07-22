@@ -4,7 +4,7 @@
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](exporting-data-from-pixelorama-(ru))
 
 <p align="center">
-<img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/2d6a304f-b342-4926-9ec1-a5140651339a" />
+<img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/ff588aa0-b22c-4e93-930f-73a20907bf1c" />
 </p>
 
 [Pixelorama](https://orama-interactive.itch.io/pixelorama) - это pixel-art редактор, построенный на базе движка Godot. Отличный пример того, что Godot может использоваться не только как игровой движок, но и как средство разработки настольных приложений. Это программное обеспечение с открытым исходным кодом, распространяется по лицензии MIT. Репозиторий находится на [GitHub](https://github.com/Orama-Interactive/Pixelorama).
