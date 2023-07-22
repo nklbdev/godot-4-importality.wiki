@@ -7,7 +7,7 @@
 <img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/635e04ff-a1dd-489e-813d-e99262ffb413" />
 </p>
 
-Pencil2D - это простой и очень отзывчивый редактор анимаций. В нём легче всего начать создавать свои первые мультфильмы или даже игровые ассеты.
+[Pencil2D](https://www.pencil2d.org) - это простой и очень отзывчивый редактор анимаций. В нём легче всего начать создавать свои первые мультфильмы или даже игровые ассеты.
 
 <p align="center">
 <img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/27b2802c-408f-4cf6-a6c1-a0a99dd070ad" />
