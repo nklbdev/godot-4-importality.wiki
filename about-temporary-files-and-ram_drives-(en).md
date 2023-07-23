@@ -1,7 +1,7 @@
 # About temporary files and RAM-Drives
 
-[![en](https://img.shields.io/badge/lang-en-red.svg)](about-ram_drives-(en))
-[![ru](https://img.shields.io/badge/lang-ru-green.svg)](about-ram_drives-(ru))
+[![en](https://img.shields.io/badge/lang-en-red.svg)](about-temporary-files-and-ram_drives-(en))
+[![ru](https://img.shields.io/badge/lang-ru-green.svg)](about-temporary-files-and-ram_drives-(ru))
 
 TODO: translate
 

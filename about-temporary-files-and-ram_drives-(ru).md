@@ -1,7 +1,7 @@
 # Про временные файлы и накопители в оперативной памяти (RAM-Drive)
 
-[![en](https://img.shields.io/badge/lang-en-red.svg)](about-ram_drives-(en))
-[![ru](https://img.shields.io/badge/lang-ru-green.svg)](about-ram_drives-(ru))
+[![en](https://img.shields.io/badge/lang-en-red.svg)](about-temporary-files-and-ram_drives-(en))
+[![ru](https://img.shields.io/badge/lang-ru-green.svg)](about-temporary-files-and-ram_drives-(ru))
 
 Для некоторых исходных форматов графики (Aseprite, Krita или Pencil2D) для экспорта их в последовательность изображений требуется запустить приложение, в котором они были сделаны, с помощью консольной команды. Krita и Pencil2D генерируют набор пронумерованных `*.png`-файлов. Aseprite создает уже упакованный атлас (sprite sheet). После этого импортер прочитывает их и удаляет. Место, где они будут создаваться, нужно указать в настройках плагина.
 

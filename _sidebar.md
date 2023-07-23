@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [Importality](home)
-- [About RAM-Drives](about-ram_drives-(en))
+- [About temporary files and RAM-Drives](about-temporary-files-and-ram_drives-(en))
 - [Exporting data from source files](export-(en))
     - [Aseprite](exporting-data-from-aseprite-(en))
     - [GIF](exporting-data-from-gif-(en))

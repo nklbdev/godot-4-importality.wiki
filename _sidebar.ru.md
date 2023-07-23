@@ -1,7 +1,7 @@
 # Содержание
 
 - [Importality](home-(ru))
-- [Про накопители в оперативной памяти (RAM-Drive)](about-ram_drives-(ru))
+- [Про временные файлы и накопители в оперативной памяти (RAM-Drive)](about-temporary-files-and-ram_drives-(ru))
 - [Экспорт данных из исходных файлов](exporting-data-(ru))
     - [Aseprite](exporting-data-from-aseprite-(ru))
     - [GIF](exporting-data-from-gif-(ru))
