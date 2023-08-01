@@ -35,3 +35,24 @@ If you import a `*.aseprite` file as an image, only the first frame of the image
 </p>
 
 If there are any errors during the import, carefully read the messages in the "Output" console and check if the paths in the addon settings (in the project settings) and the import parameters are filled in correctly. Removing the `*.import` file next to the `*.aseprite` file and files of the same name from the hidden `.godot/imported` folder can also help. If these steps don't help, [create an issue](https://github.com/nklbdev/godot-4-importality/issues) about your problem in this repository, and describe your problem there. Specify in it your operating system, version of Aseprite, its distribution method and version of the Godot engine. Attach screenshots and other materials that will help you reproduce and fix your problem. You will greatly help this development of the project!
+
+## Known Issues
+
+### [#1 Aseprite sometimes incorrectly handles paddings between sprites when packing sprite sheets](https://github.com/nklbdev/godot-4-importality/issues/1)
+
+Aseprite sometimes has bugs when packing the sprite sheete, related to spacings between the sprites and the edges of the atlas.
+
+For example, a free set of template animations by the author [Zeggy](https://zegley.itch.io), which can be downloaded from [itch.io](https://zegley.itch.io/2d-platformermetroidvania-asset-pack), Aseprite packs the sprite sheet incorrectly if you specify options:
+
+- Sheet Type: Packed
+- Trim Cels: True
+- Border Padding: 1
+- Spacing (Shape Padding): 1
+
+![image](https://github.com/nklbdev/godot-4-importality/assets/7024016/927c22fd-7523-4590-bcfd-b44a037ef449)
+
+In the picture below, I filled the entire area not used by the sprites with blue, and the places where the sprites are in contact with each other and with the borders of the atlas became visible.
+
+Due to this error, in the near future I will transfer the sprite sheet packing from the Aseprite functionality to my own algorithm, which is used to pack sprite sheets in integrations with other applications.
+
+![ASEPRITE_BUG](https://github.com/nklbdev/godot-4-importality/assets/7024016/a8de8240-1db4-425c-b269-75f6506cd23a)
