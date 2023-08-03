@@ -3,7 +3,7 @@
 - [Importality](home-(ru))
 - [Про временные файлы и накопители в оперативной памяти (RAM-Drive)](about-temporary-files-and-ram_drives-(ru))
 - [Экспорт данных из исходных файлов](exporting-data-(ru))
-    - [Aseprite](exporting-data-from-aseprite-(ru))
+    - [Aseprite/LibreSprite](exporting-data-from-aseprite-(ru))
     - [Krita](exporting-data-from-krita-(ru))
     - [Pencil2D](exporting-data-from-pencil_2d-(ru))
     - [Piskel](exporting-data-from-piskel-(ru))

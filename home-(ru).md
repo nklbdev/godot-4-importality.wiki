@@ -13,7 +13,7 @@
 
 Importality может импортировать в Godot графику и анимацию из самых популярных приложений в этой сфере:
 
-- Aseprite
+- Aseprite/LibreSprite
 - Krita
 - Pencil2D
 - Piskel

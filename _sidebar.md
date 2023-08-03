@@ -3,7 +3,7 @@
 - [Importality](home)
 - [About temporary files and RAM-Drives](about-temporary-files-and-ram_drives-(en))
 - [Exporting data from source files](export-(en))
-    - [Aseprite](exporting-data-from-aseprite-(en))
+    - [Aseprite/LibreSprite](exporting-data-from-aseprite-(en))
     - [Krita](exporting-data-from-krita-(en))
     - [Pencil2D](exporting-data-from-pencil_2d-(en))
     - [Piskel](exporting-data-from-piskel-(en))

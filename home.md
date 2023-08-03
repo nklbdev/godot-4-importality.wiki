@@ -13,7 +13,7 @@ It can import many graphics and sound source files into its projects and has a [
 
 Importality can import graphics and animations from the most popular applications in this field into Godot:
 
-- Aseprite
+- Aseprite/LibreSprite
 - Krita
 - Pencil2D
 - Piskel

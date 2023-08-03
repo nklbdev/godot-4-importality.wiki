@@ -3,7 +3,7 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](about-temporary-files-and-ram_drives-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](about-temporary-files-and-ram_drives-(ru))
 
-Для некоторых исходных форматов графики (Aseprite, Krita или Pencil2D) для экспорта их в последовательность изображений требуется запустить приложение, в котором они были сделаны, с помощью консольной команды. Krita и Pencil2D генерируют набор пронумерованных `*.png`-файлов. Aseprite создает уже упакованный атлас (sprite sheet). После этого импортер прочитывает их и удаляет. Место, где они будут создаваться, нужно указать в настройках плагина.
+Для некоторых исходных форматов графики (Aseprite/LibreSprite, Krita или Pencil2D) для экспорта их в последовательность изображений требуется запустить приложение, в котором они были сделаны, с помощью консольной команды. Krita и Pencil2D генерируют набор пронумерованных `*.png`-файлов. Aseprite/LibreSprite создает уже упакованный атлас (sprite sheet). После этого импортер прочитывает их и удаляет. Место, где они будут создаваться, нужно указать в настройках плагина.
 
 <p align="center">
 <img alt="Settings" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/5995a753-cd2b-46f1-9f96-014977b1297c" />
