@@ -26,6 +26,7 @@ In Krita, it is possible to export an animation to a sequence of image files via
 ```
 > path/to/krita.com --export-sequence --export-filename <base_file_name>.<format_extension> path/to/source/file.kra
 ```
+**Attention! Krita exports vector layers from the GUI, but doesn't export from the command line interface.**
 
 In order not to have to manually call the export from Krita manually and then configure the import of its results into the Godot project, you can configure the import of `*.kra` files using Importality. To do this, in the project settings in the "Importality" section [specify the directory of temporary files](about-temporary-files-and-ram_drives-(en)) and configure the Krita command and its parameters using one of the methods given at the end of the article. Then select the `*.kra` file in the Godot file system tree, on the "Import" tab, select the desired import format, configure its parameters and click the "Reimport" button. If you change the import format, the engine may require a restart.
 
