@@ -49,10 +49,10 @@ For example:
 ```
 Idle -r:0
 Walk -r:0
-Jump-r:1
-Crouch-r:1
-Hurt-r:1
-Die-r:1
+Jump -r:1
+Crouch -r:1
+Hurt -r:1
+Die -r:1
 Special -d:pp -r:0
 ```
 
