@@ -28,7 +28,7 @@ In Krita, it is possible to export an animation to a sequence of image files via
 ```
 **Attention! Krita exports vector layers from the GUI, but doesn't export from the command line interface.**
 
-In order not to have to manually call the export from Krita manually and then configure the import of its results into the Godot project, you can configure the import of `*.kra` files using Importality. To do this, in the project settings in the "Importality" section [specify the directory of temporary files](about-temporary-files-and-ram_drives-(en)) and configure the Krita command and its parameters using one of the methods given at the end of the article. Then select the `*.kra` file in the Godot file system tree, on the "Import" tab, select the desired import format, configure its parameters and click the "Reimport" button. If you change the import format, the engine may require a restart.
+In order not to have to manually call the export from Krita manually and then configure the import of its results into the Godot project, you can configure the import of `*.kra` files using Importality. To do this, in the editor settings in the "Importality" section [specify the directory of temporary files](about-temporary-files-and-ram_drives-(en)) and configure the Krita command and its parameters using one of the methods given at the end of the article. Then select the `*.kra` file in the Godot file system tree, on the "Import" tab, select the desired import format, configure its parameters and click the "Reimport" button. If you change the import format, the engine may require a restart.
 
 Unfortunately, in "stories" you cannot separately specify the direction of playback and the number of repetitions of the animation. Therefore, to specify these parameters, use the suffixes added at the end of the "story" name:
 
@@ -111,7 +111,7 @@ But what if you draw a few more frames, save the file, and switch to the Godot w
      - The script will prompt you to enter a username and password. Enter the credentials of new user you just created.
      - The script will create a file with encrypted credentials. The PowerShell window can now be closed.
 1. **Configure Godot to launch Krita with this script.**
-     - To do this, open the plugin settings in the project settings (Project Settings -> General -> Advanced Settings -> Importality)
+     - To do this, open the plugin settings in the editor settings (Editor Settings -> General -> Advanced Settings -> Importality)
      - For Krita Command, enter `powershell`
      - Expand the Krita Command Arguments array, and increase the number of elements to 4.
      - Specify command arguments (example in the screenshot below):

@@ -7,7 +7,7 @@ Each of the configured integrations can import the source files of the target ap
 
 But there are a lot of other graphic formats that cannot be imported as animations, but you would like to import them as regular images too. To do this, Importality has a built-in `Custom Image Loader` - an extension that allows you to import files with any extensions using external command line utilities. This opens up unlimited import possibilities, because any self-written scripts can be used as a utility.
 
-To configure the Custom Image Loader open the Importality settings in `Project Settings`->`General`->`Advanced Settings`->`Importality`. Here you will find the settings line "Command Building Rules for Custom Image Loader". This setting is an array of strings. Increase the size of the array and enter your own rules for constructing commands.
+To configure the Custom Image Loader open the Importality settings in `Editor Settings`->`General`->`Advanced Settings`->`Importality`. Here you will find the settings line "Command Building Rules for Custom Image Loader". This setting is an array of strings. Increase the size of the array and enter your own rules for constructing commands.
 
 <p align="center">
 <img alt="Logo" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/9db5a232-0416-42ee-98a3-503dea4bf338" />

@@ -51,3 +51,31 @@ Special -d:pp -r:0
 <p-align="center">
 <img alt="Screenshot" src="https://github.com/nklbdev/godot-4-importality/assets/7024016/dd8bd32a-a714-40dd-9674-b9b0f261e54c" />
 </p>
+
+## Split layers
+
+By default, Importality composites all visible layers into a single sprite per frame. Enabling the **Split layers** import option creates a separate set of animations for each visible pixel layer. The resulting animation names follow the pattern:
+
+```
+<layer_name>/<tag_name>
+```
+
+This is useful when you have several character animations drawn on different layers simultaneously so that you can see them all at once in Pixelorama.
+
+## Per-layer canvas offset
+
+When working with split layers, each layer may be drawn at a different position on the canvas. To correctly position sprites after import, you can specify a per-layer canvas offset using the `-o:x,y` parameter. The offset shifts the layer content so that the point `(x, y)` on the canvas becomes the origin `(0, 0)` in the exported sprite.
+
+You can specify the offset in two ways — the layer name takes priority over user data:
+
+**In the layer name:**
+```
+My Layer -o:64,0
+```
+
+**In the layer User Data field** (available in layer properties):
+```
+-o:64,0
+```
+
+Both `x` and `y` may be negative. Pixels outside the canvas bounds after the shift are clipped automatically.

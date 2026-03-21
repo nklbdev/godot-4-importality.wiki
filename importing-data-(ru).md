@@ -3,6 +3,14 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](importing-data-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](importing-data-(ru))
 
+## Анимация RESET
+
+Для ресурсов, использующих `AnimationPlayer` (Sprite2D с AnimationPlayer, Sprite3D с AnimationPlayer, TextureRect с AnimationPlayer), а также для `SpriteFrames` (AnimatedSprite2D, AnimatedSprite3D), Importality может автоматически создавать специальную анимацию с именем **RESET**.
+
+Эта анимация содержит единственный ключевой кадр в момент времени 0, который устанавливает на узле первый кадр первой импортированной анимации. Godot использует анимацию RESET для возврата узла в визуальное состояние по умолчанию, когда никакая другая анимация не воспроизводится — это предотвращает показ "замороженного" кадра от последней проигранной анимации.
+
+Включите опцию импорта **Create RESET animation**, чтобы Importality создавал её автоматически. Она не создаётся, если анимация с именем RESET уже существует в вашем ресурсе.
+
 ## Варианты сохранения текстуры
 
 <p align="center">
