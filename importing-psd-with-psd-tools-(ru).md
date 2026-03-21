@@ -31,7 +31,7 @@ PSDImage.open(sys.argv[1]).composite().save(sys.argv[2])
 
 ## Настройка Importality
 
-В Godot откройте **Project Settings → General → Advanced Settings → Importality** и найдите настройку **Command Building Rules for Custom Image Loader**. Добавьте правило для расширения `psd`.
+В Godot откройте **Editor Settings → General → Advanced Settings → Importality** и найдите настройку **Command Building Rules for Custom Image Loader**. Добавьте правило для расширения `psd`.
 
 **Windows:**
 ```
@@ -49,6 +49,8 @@ python -m pip install psd-tools
 ```
 
 Исправьте путь до скрипта на тот, который используется у вас. После сохранения настроек перезапустите плагин, чтобы он подхватил новое расширение.
+
+<img width="1319" height="736" alt="image" src="https://github.com/user-attachments/assets/5e4255ef-1149-4a98-828d-892a543b3b7a" />
 
 Перед тем как использовать правило в плагине, протестируйте команду в терминале:
 
