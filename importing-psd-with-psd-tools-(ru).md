@@ -3,6 +3,8 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](importing-psd-with-psd-tools-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](importing-psd-with-psd-tools-(ru))
 
+<img width="484" height="393" alt="image" src="https://github.com/user-attachments/assets/1cc10382-9f14-4032-a76d-f49c76835e9e" />
+
 [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) сохраняет проекты в формате PSD. Большинство консольных конвертеров изображений рендерят PSD-файлы с белым фоном, теряя прозрачность. [psd-tools](https://github.com/psd-tools/psd-tools) — библиотека Python — корректно компонует все слои с полной поддержкой альфа-канала и сохраняет прозрачный фон.
 
 ## Требования
