@@ -3,6 +3,8 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](importing-psd-with-psd-tools-(en))
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](importing-psd-with-psd-tools-(ru))
 
+<img width="484" height="393" alt="image" src="https://github.com/user-attachments/assets/1cc10382-9f14-4032-a76d-f49c76835e9e" />
+
 [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) saves projects in the PSD format. Most command-line image converters render PSD files with a white background, discarding transparency. [psd-tools](https://github.com/psd-tools/psd-tools) — a Python library — correctly composites all layers with full alpha channel support, producing a proper transparent PNG.
 
 ## Requirements
