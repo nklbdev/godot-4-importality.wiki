@@ -3,6 +3,7 @@
 - [Importality](home)
 - [About temporary files and RAM-Drives](about-temporary-files-and-ram_drives-(en))
 - [Importing source files as regular images](importing-as-regular-images-(en))
+    - [PSD (Adobe Photoshop) via psd-tools](importing-psd-with-psd-tools-(en))
 - [Exporting data from source files](export-(en))
     - [Aseprite/LibreSprite](exporting-data-from-aseprite-(en))
     - [Krita](exporting-data-from-krita-(en))

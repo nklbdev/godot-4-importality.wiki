@@ -3,6 +3,7 @@
 - [Importality](home-(ru))
 - [Про временные файлы и накопители в оперативной памяти (RAM-Drive)](about-temporary-files-and-ram_drives-(ru))
 - [Импорт исходных файлов как обычных изображений](importing-as-regular-images-(ru))
+    - [PSD (Adobe Photoshop) через psd-tools](importing-psd-with-psd-tools-(ru))
 - [Экспорт данных из исходных файлов](exporting-data-(ru))
     - [Aseprite/LibreSprite](exporting-data-from-aseprite-(ru))
     - [Krita](exporting-data-from-krita-(ru))

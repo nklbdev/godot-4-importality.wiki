@@ -77,6 +77,8 @@ To import a Paint.NET document (file with `pdn` extension) using `pdn2png` utili
 pdn: "C:\Program Files (x86)\CoolUtils\TotalImageConverter\pdn2png.exe" /outfile={out_path_b} {in_path_b}
 ```
 
-## Restrictions
+## PSD (Adobe Photoshop) files
 
-Unfortunately, no utility was found that can convert PSD (Adobe PhotoShop Document) files to PNG with transparent background. They all make the background white. If you find one, please let us know, you will help the project a lot!
+Most command-line converters render PSD files with a white background, discarding transparency. A working solution using the [psd-tools](https://github.com/psd-tools/psd-tools) Python library is described on a separate page:
+
+[Importing PSD files using psd-tools](importing-psd-with-psd-tools-(en))

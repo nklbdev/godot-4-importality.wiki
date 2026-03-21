@@ -76,6 +76,8 @@ xcf: C:\Utils\imagemagick\convert.exe {in_path_b} {out_path_b}
 pdn: "C:\Program Files (x86)\CoolUtils\TotalImageConverter\pdn2png.exe" /outfile={out_path_b} {in_path_b}
 ```
 
-## Ограничения
+## Файлы PSD (Adobe Photoshop)
 
-К сожалению, не было найдено ни одной утилиты, способной преобразовать файлы PSD (Adobe PhotoShop Document) в PNG с сохранением прозрачного фона. Все они делают фон белым. Если вы обнаружите такую, сообщите об этом, вы очень поможете проекту!
+Большинство консольных конвертеров рендерят PSD-файлы с белым фоном, теряя прозрачность. Рабочее решение на основе библиотеки Python [psd-tools](https://github.com/psd-tools/psd-tools) описано на отдельной странице:
+
+[Импорт PSD-файлов с помощью psd-tools](importing-psd-with-psd-tools-(ru))
