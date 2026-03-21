@@ -31,7 +31,7 @@ It takes two arguments: the path to the source PSD file and the path for the out
 
 ## Importality configuration
 
-In Godot, open **Project Settings → General → Advanced Settings → Importality** and find the **Command Building Rules for Custom Image Loader** setting. Add a rule for the `psd` extension.
+In Godot, open **Editor Settings → General → Advanced Settings → Importality** and find the **Command Building Rules for Custom Image Loader** setting. Add a rule for the `psd` extension.
 
 **Windows:**
 ```
@@ -49,6 +49,8 @@ python -m pip install psd-tools
 ```
 
 Correct the path to the script to match your system. After saving the settings, restart the plugin so that it picks up the new extension.
+
+<img width="1319" height="736" alt="image" src="https://github.com/user-attachments/assets/5e4255ef-1149-4a98-828d-892a543b3b7a" />
 
 Before using the rule in the plugin, test the command in a terminal:
 
